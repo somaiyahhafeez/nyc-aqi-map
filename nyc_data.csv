@@ -1,6 +1,6 @@
 borough,latitude,longitude,AQI,pollutant,category,color,updated
-Bronx,40.816101,-73.902199,22,PM2.5,Good,#00e400,2026-12-31 21:24
-Brooklyn,40.641819,-74.018707,21,PM2.5,Good,#00e400,2026-12-31 21:24
-Manhattan,40.770908,-74.036218,47,PM2.5,Good,#00e400,2026-12-31 21:24
-Queens,40.739264,-73.817694,36,PM2.5,Good,#00e400,2026-12-31 21:24
-Staten Island,40.63306,-74.137156,62,PM2.5,Moderate,#ffff00,2026-12-31 21:24
+Bronx,40.816101,-73.902199,38,PM2.5,Good,#00e400,2027-01-01 05:39
+Brooklyn,40.641819,-74.018707,53,PM2.5,Moderate,#ffff00,2027-01-01 05:39
+Manhattan,40.770908,-74.036218,82,PM2.5,Moderate,#ffff00,2027-01-01 05:39
+Queens,40.739264,-73.817694,39,PM2.5,Good,#00e400,2027-01-01 05:39
+Staten Island,40.63306,-74.137156,111,PM2.5,Unhealthy for Sensitive Groups,#ff7e00,2027-01-01 05:39
